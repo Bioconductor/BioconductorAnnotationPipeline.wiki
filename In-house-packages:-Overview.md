@@ -1,12 +1,10 @@
-#### Overview  
+#### Overview: 
 
 The package building process consists of 3 primary steps described in detail on their own page: [Download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download), [Parse](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Parse) and [Build](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Build).
 
 The build system is based on a set of (mostly) bash scripts, in
 various different directories that are called by the top-level
-master.sh script, which is in
->/home/ubuntu/cpg_anno/AnnotationBuildPipeline/annosrc
-on the current (as of 10/2015) AMI. This script calls four
+master.sh script which calls four
 sub-scripts:
 
 * src_download.sh  
