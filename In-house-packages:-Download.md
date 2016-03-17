@@ -1,6 +1,6 @@
-# Downloading (src_download.sh)
+### Downloads
 
-## resources  
+#### resources  
 * go  
 * gene   
 Used to create organism specific sqlite dbs. We only keep gene2accession and gene2unigene mapping
@@ -18,8 +18,8 @@ EC number and GO ID mapping
 * inparanoid  
   FIXME: last date is 2007; keep it? Do flybase IDs need to be updated each time?
 
-## scripts  
+#### scripts  
 src_download.sh calls data-specific download.sh
 
-## TODO:
+#### TODO:
 - If data haven't changed we should just bump version and not re-generate; ie, don't run the 'parse' and 'build' scripts?
