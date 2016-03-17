@@ -1,23 +1,32 @@
 #### Resources  
+##### Current builds:
 * go  
+  ftp://ftp.geneontology.org/pub/go/godatabase/archive/latest-lite/
+* unigene  
+  ftp://ftp.ncbi.nih.gov/repository/UniGene/
 * gene   
+  ftp://ftp.ncbi.nlm.nih.gov/gene/DATA  
 Used to create organism specific sqlite dbs. We only keep gene2accession and gene2unigene mapping
 data extracted from both Entrez Gene and UniGene used to generate the probe to Entrez Gene mapping for individual chips.
-* goext  
-EC number and GO ID mapping
+* goext
+  http://www.geneontology.org/external2go  
+  EC number and GO ID mapping
 * ucsc  
+  ftp://hgdownload.cse.ucsc.edu/goldenPath/
 * yeast  
-* tair  
+  http://downloads.yeastgenome.org/
 * ensembl  
-* plasmoDB    
-  NOTE: The date in download.sh must be checked manually before each release; currently no way to auto-detect date
+  ftp://ftp.ensembl.org/pub/current_fasta
+* plasmoDB   
+   http://plasmodb.org/common/downloads/release-25/Pfalciparum3D7/txt/
 * pfam   
-  FIXME: can't find data; last date not hard-coded, is it 2013-March12 saved data? 
+  ftp://ftp.ebi.ac.uk/pub/databases/Pfam/current_release
+
+##### Deprecated:
 * inparanoid  
   FIXME: last date is 2007; keep it? Do flybase IDs need to be updated each time?
+* tair  
+  ftp://ftp.arabidopsis.org/
 
 #### Scripts  
 src_download.sh calls data-specific download.sh
-
-#### TODO:
-- If data haven't changed we should just bump version and not re-generate; ie, don't run the 'parse' and 'build' scripts?
