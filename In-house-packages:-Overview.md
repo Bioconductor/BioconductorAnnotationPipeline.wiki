@@ -2,6 +2,10 @@
 
 The package building process consists of 3 primary steps described in detail on their own page: [Download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download), [Parse](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Parse) and [Build](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Build).
 
+TBD: What packages are built, order, etc.
+
+#### Script overview: 
+
 The build system is based on a set of (mostly) bash scripts, in
 various different directories that are called by the top-level
 master.sh script which calls four
