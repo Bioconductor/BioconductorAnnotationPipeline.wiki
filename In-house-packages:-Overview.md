@@ -5,6 +5,6 @@
 ### Packages:  
 * db0  
 * OrgDb  
-* ChipDb  
+* OrganismDb  
 * TxDb  
 * one-offs  
