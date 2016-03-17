@@ -1,5 +1,3 @@
-### Downloads
-
 #### resources  
 * go  
 * gene   
