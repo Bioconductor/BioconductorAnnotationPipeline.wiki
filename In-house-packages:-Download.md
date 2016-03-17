@@ -1,4 +1,4 @@
-#### resources  
+#### Resources  
 * go  
 * gene   
 Used to create organism specific sqlite dbs. We only keep gene2accession and gene2unigene mapping
@@ -16,7 +16,7 @@ EC number and GO ID mapping
 * inparanoid  
   FIXME: last date is 2007; keep it? Do flybase IDs need to be updated each time?
 
-#### scripts  
+#### Scripts  
 src_download.sh calls data-specific download.sh
 
 #### TODO:
