@@ -32,5 +32,5 @@ to directory.
 #### Notes:
 
 The update_individual.sh script appears to be outdated, and Jim MacDonald didn't
-run that one. I think it is intended to build all the individual affy
+run that one; it was intended to build all the individual affy
 ChipDb packages. Jim outlined how he built the ChipDb packages on the [SOP page](https://hedgehog.fhcrc.org/bioconductor/trunk/bioC/Docs/StandardOperatingProcedure/annotation-build-overview.Rmd).
