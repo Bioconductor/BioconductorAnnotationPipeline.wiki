@@ -8,11 +8,11 @@
   ftp://ftp.ncbi.nlm.nih.gov/gene/DATA  
 Used to create organism specific sqlite dbs. We only keep gene2accession and gene2unigene mapping
 data extracted from both Entrez Gene and UniGene used to generate the probe to Entrez Gene mapping for individual chips.
-* goext
+* goext  
   http://www.geneontology.org/external2go  
   EC number and GO ID mapping
 * ucsc  
-  ftp://hgdownload.cse.ucsc.edu/goldenPath/
+  ftp://hgdownload.cse.ucsc.edu/goldenPath/  
 * yeast  
   http://downloads.yeastgenome.org/
 * ensembl  
@@ -30,3 +30,12 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
 
 #### Scripts  
 src_download.sh calls data-specific download.sh
+
+#### Packages:  
+* db0  
+Contain the chipmapsrc* and chipsrc* sqlite dbs in inst/extdata.
+* OrgDb  
+* ChipDb  
+* TxDb  
+Code is completely self-contained in GenomicFeatures::scripts/makeTxDbs.R which downloads and processes the data.
+Nothing on the AMI is relevant to the TxDb packages other than an upload directory where the packages were staged before the final push.
