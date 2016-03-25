@@ -30,15 +30,6 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
   Last release was 2007; intermingled with flybase ...  
 * KEGG.db
 
-
 #### Scripts  
 src_download.sh calls data-specific download.sh
 
-#### Packages:  
-* db0  
-Contain the chipmapsrc* and chipsrc* sqlite dbs in inst/extdata.
-* OrgDb  
-* ChipDb  
-* TxDb  
-Code is completely self-contained in GenomicFeatures::scripts/makeTxDbs.R which downloads and processes the data.
-Nothing on the AMI is relevant to the TxDb packages other than an upload directory where the packages were staged before the final push.
