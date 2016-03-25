@@ -1,6 +1,6 @@
 #### Overview: 
 
-Code in this package is for building OrdDb, ChipDb, chip and TxDb packages. As of Bioconductor 3.3 we propagate but no longer build microarray packages. The leaves the OrgDb and TxDb
+Code in this packages builds a set of OrdDb, ChipDb, chip and TxDb packages. As of Bioconductor 3.3 we propagate but no longer build microarray packages (ChipDb, probe, cddf).
 
 Building of BSGenome, SNPlocs and XtraSNPlocs is done by Herve.
 
@@ -9,20 +9,25 @@ Building of BSGenome, SNPlocs and XtraSNPlocs is done by Herve.
 The build system is based on a set of (mostly) bash scripts, in various different directories that are called by the top-level master.sh script which calls sub-scripts.  
 High-level steps:  
 * data download and prep  
-  Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download,   [parse](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Parse) and [build]  (https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Build) scripts.
-  These output the chipsrc* and chipmapsrc*, GO, PFAM, ensembl and other intermediate sqlite dbs
+  Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download),   [parse](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Parse) and [build]  (https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Build) scripts.
+  The parse and build scritps output the chipsrc* and chipmapsrc*, GO, PFAM, ensembl and other intermediate sqlite dbs
 * compute map_counts  
-  Run map_counts/getdb.sh which counts tables in a subset of the chipsrc databases and puts the counts in
-  individual chipsrc tables in map_counts.sqlite. The R code in that dir then goes through the tables to make
-  sure the counts for the current run are comparable to the previous run.
-* make the db0 pacakges
-  Use newPipe/makeDbZeros.R; pass in the version
-* install the db0 packages  
-* generate GO.db, KEGG.db, PFAM.db and inparanoid packages
+  Run map_counts/getdb.sh which counts tables in a subset of the chipsrc databases. These numbers are compared to those from the last release; warnings are issued for discrepancies >10%.
+* build db0 packages  
+* install db0 packages  
+* build GO.db, KEGG.db, PFAM.db and inparanoid packages
 * modify the version for the OrgDb packages in AnnotationForge/inst/  
 * generate the OrgDb packages
 
-### FIXME:
+### Propagated but not rebuilt:  
+* KEGG.db  
+* inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
+
+### FIXME:  
+* Marc's notes:  
+  The .db0 packages need to be phased out in favor of using existing
+  org packages (many of which can now be retrieved from the
+  AnnotationHub) and the new makeChipPackage() function.
 * ANNDBPKG_INDEX.TXT in AnnotationForge/inst/exdtat/GentlemanLab has hard-coded versions for (all?) packages.
 * Should IPI identifiers be removed from the pfam and prosite tables of chipsrc sqlite dbs for human,
   mouse, rat, zebrafish, bovine, and chicken? IPI was a database of protein IDs maintained by 
