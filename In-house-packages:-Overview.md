@@ -14,7 +14,8 @@ High-level steps:
   sure the counts for the current run are comparable to the previous run.
 * make the db0 pacakges
   Use newPipe/makeDbZeros.R; pass in the version
-* install the db0 packages
+* install the db0 packages  
+* generate GO.db, KEGG.db, PFAM.db and yeast.db
 * modify the version for the OrgDb packages in AnnotationForge/inst/
 
 
@@ -28,6 +29,13 @@ In Bioconductor 3.5 (April 2016):
 * Should IPI identifiers be removed from the pfam and prosite tables of chipsrc sqlite dbs for human,
   mouse, rat, zebrafish, bovine, and chicken? IPI was a database of protein IDs maintained by 
   Embl-Ebi that was closed in 2011; replacements are RefSeq and EnsemblProt IDs.
+* new solution for tRNAs:  
+  Marc's notes in makeTerminalDBPkgs:
+  this last script is out of repair (but we need a new solution for tRNAs anyways)
+  source(system.file("script","maketRNAFDb.R", package="GenomicFeatures"))
+  TODO: I need to edit the following script so that it makes it in the TxDbOutDir...
+  I think this has been superceded by something better (AnnotationHub)
+  source(system.file("script","maketRNAFDb.R", package="GenomicFeatures"))
 
 #### Notes:  
 The update_individual.sh script appears to be outdated, and Jim MacDonald didn't
