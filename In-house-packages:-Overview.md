@@ -13,11 +13,19 @@ High-level steps:
   The parse and build scritps output the chipsrc* and chipmapsrc*, GO, PFAM, ensembl and other intermediate sqlite dbs
 * compute map_counts  
   Run map_counts/getdb.sh which counts tables in a subset of the chipsrc databases. These numbers are compared to those from the last release; warnings are issued for discrepancies >10%.
-* build db0 packages  
-* install db0 packages  
-* build GO.db, KEGG.db, PFAM.db and inparanoid packages
-* modify the version for the OrgDb packages in AnnotationForge/inst/  
-* generate the OrgDb packages
+* db0 packages:  
+    - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
+    - build and check db0s 
+* OrgDb, PFAM.db, GO.db packages:
+    - install the new db0 packages
+    - makeTerminalDBPkgs.R creates the OrgDb, TxDb and a variety of 'other' packages. For the OrgDbs, 
+      GO.db and PFAM.db, modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
+      for the version and potentially the path to the sqlite file.
+    - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs
+    - install the most current GO.db before building and checking OrgDbs
+* TxDb packages:
+    - modify GenomicFeatures/inst/script/makeTxDb.R as appropriate
+    - run the portion of makeTerminalDBPkgs.R that generates the TxDbs
 
 ### Propagated but not rebuilt:  
 * KEGG.db  
