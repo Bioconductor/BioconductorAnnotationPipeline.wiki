@@ -1,6 +1,6 @@
 #### Overview: 
 
-Code in this packages builds a set of OrdDb, ChipDb, chip and TxDb packages. As of Bioconductor 3.3 we propagate but no longer build microarray packages (ChipDb, probe, cddf).
+Code in this packages builds a set of OrdDb, ChipDb, chip and TxDb packages. As of Bioconductor 3.3 we propagate but no longer build microarray packages (ChipDb, probe, cdf).
 
 Building of BSGenome, SNPlocs and XtraSNPlocs is done by Herve.
 
@@ -28,6 +28,7 @@ High-level steps:
     - run the portion of makeTerminalDBPkgs.R that generates the TxDbs
 
 ### Propagated but not rebuilt:  
+* all ChipDb, probe and cdf packages
 * KEGG.db  
 * inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
 
