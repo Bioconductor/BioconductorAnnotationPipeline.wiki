@@ -10,8 +10,8 @@ The build system is based on a set of (mostly) bash scripts, in various differen
 High-level steps:  
 * data download and prep  
     - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download),   [parse](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Parse) and [build]  (https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Build) scripts.
-  The parse and build scritps output the chipsrc* and chipmapsrc*, GO, PFAM, ensembl and other intermediate sqlite dbs.
-    - Run map_counts/getdb.sh which counts tables in a subset of the chipsrc databases. These numbers are compared 
+  The parse and build scripts output the chipsrc* and chipmapsrc*, and other intermediate sqlite dbs.
+  - Run map_counts/getdb.sh which counts tables in a subset of the chipsrc databases. These numbers are compared 
       to those from the last release; warnings are issued for discrepancies >10%.
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
