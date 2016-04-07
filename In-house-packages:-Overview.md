@@ -16,6 +16,7 @@ High-level steps:
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s 
+    - NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
 * OrgDb, PFAM.db, GO.db packages:
     - install the new db0 packages
     - makeTerminalDBPkgs.R creates the OrgDb, TxDb and a variety of 'other' packages. For the OrgDbs, 
