@@ -34,6 +34,7 @@ High-level steps:
 * inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
 
 ### FIXME:  
+* tair needs work: the current parse script is broken; last data from April 2015
 * Marc's notes:  
   The .db0 packages need to be phased out in favor of using existing
   org packages (many of which can now be retrieved from the
