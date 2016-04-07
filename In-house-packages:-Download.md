@@ -1,5 +1,5 @@
 #### Resources  
-##### Current:
+##### Current downloads:
 * go  
   ftp://ftp.geneontology.org/pub/go/godatabase/archive/latest-lite/
 * unigene  
@@ -21,15 +21,14 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
    http://plasmodb.org/common/downloads/release-25/Pfalciparum3D7/txt/
 * pfam   
   ftp://ftp.ebi.ac.uk/pub/databases/Pfam/current_release  
-* tair
-  ftp://ftp.arabidopsis.org
-  Last release was April 2015. Used to build db0 and OrgDb packages. Data are static but for Bioconductor 3.3 they were rebuilt and reversioned. If another release doesn't come out before Fall 2016 ask on biocdevel if we want to keep this.
-
-##### Propagated but not rebuilt:
 * inparanoid  
-  Last release was 2007; intermingled with flybase ...  
-* KEGG.db
+  Last release was 2007. The code still needs to be run because it updates flybase.
+
+##### No longer downloaded:
+* KEGG.db  
+* tair  
+  ftp://ftp.arabidopsis.org
+  This is not downloaded but the parse scripts are run. Last release was April 2015. Used to build db0 and OrgDb packages. Data are static but for Bioconductor 3.3 packages were rebuilt and reversioned. If another release doesn't come out before Fall 2016 ask on biocdevel if we want to keep this.
 
 #### Scripts  
 src_download.sh calls data-specific download.sh
-
