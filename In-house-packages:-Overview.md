@@ -19,10 +19,9 @@ High-level steps:
     - NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
 * OrgDb, PFAM.db, GO.db packages:
     - install the new db0 packages
-    - makeTerminalDBPkgs.R creates the OrgDb, TxDb and a variety of 'other' packages. For the OrgDbs, 
-      GO.db and PFAM.db, modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
+    - modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
       for the version and potentially the path to the sqlite file.
-    - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs
+    - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs, PFAM.db and GO.db
     - install the most current GO.db before building and checking OrgDbs
 * reactome.db
     - build according to the README in the reactome/ directory
@@ -37,9 +36,12 @@ High-level steps:
 * KEGG.db  
 * inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
 
-### For Bioconductor 3.4
-* defunct MAPCOUNTS in reactome.db; DESCRIPTION and man pages were changed; this package is made with KEEG schema
+### TODO before Bioconductor 3.4
+* reactome.db: defunct MAPCOUNTS
+* ChipDb: add DBI to 'Suggests' and library(DBI) to _dbconn man page; deprecate MAPCOUNTS and modify man page example; bump versions
+* templates in AnnoDbPkg-templates revisit saved unit test file
 * defunct PFAM and PROSITE in ChipDb, OrgDb and db0 pacakges
+* IPI?
 
 ### FIXME:  
 * tair needs work: the current parse script is broken; last data from April 2015
