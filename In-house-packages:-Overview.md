@@ -37,6 +37,10 @@ High-level steps:
 * KEGG.db  
 * inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
 
+### For Bioconductor 3.4
+* defunct MAPCOUNTS in reactome.db; DESCRIPTION and man pages were changed; this package is made with KEEG schema
+* defunct PFAM and PROSITE in ChipDb, OrgDb and db0 pacakges
+
 ### FIXME:  
 * tair needs work: the current parse script is broken; last data from April 2015
 * Marc's notes:  
