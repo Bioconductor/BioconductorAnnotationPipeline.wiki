@@ -24,7 +24,10 @@ High-level steps:
       for the version and potentially the path to the sqlite file.
     - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs
     - install the most current GO.db before building and checking OrgDbs
-    - build and check AnnotationDbi and AnnotationForge as they have unit tests for the db0/OrgDb
+* reactome.db
+    - build according to the README in the reactome/ directory
+* testing
+    - build and check AnnotationDbi and AnnotationForge against the new OrgDdbs, PFAM.db, GO.db and reactome.db
 * TxDb packages:
     - modify GenomicFeatures/inst/script/makeTxDb.R as appropriate
     - run the portion of makeTerminalDBPkgs.R that generates the TxDbs
