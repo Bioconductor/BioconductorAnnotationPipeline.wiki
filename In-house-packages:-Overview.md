@@ -36,13 +36,6 @@ High-level steps:
 * KEGG.db  
 * inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
 
-### TODO before Bioconductor 3.4
-* reactome.db: defunct MAPCOUNTS
-* ChipDb: add DBI to 'Suggests' and library(DBI) to _dbconn man page; deprecate MAPCOUNTS and modify man page example; bump versions
-* templates in AnnoDbPkg-templates revisit saved unit test file
-* defunct PFAM and PROSITE in ChipDb, OrgDb and db0 pacakges
-* IPI?
-
 ### FIXME:  
 * tair needs work: the current parse script is broken; last data from April 2015
 * Marc's notes:  
