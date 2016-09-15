@@ -1,34 +1,47 @@
+#### Scripts  
+Run src_download.sh which calls data-specific (e.g., go, gene, ensembl, ...) download.sh. Probably best to run one data type at a time and comment out the rest. If a data type completes, confirm new data has been downloaded in the data-specific directory. If no new data were downloaded, check the timestamp on web site against the *SOURCEDATE variable in data-specific env.sh.
+
 #### Resources  
 ##### Current downloads:
 * go  
+  Appears to be current, now updated weekly at  
   ftp://ftp.geneontology.org/pub/go/godatabase/archive/latest-lite/
 * unigene  
+  Last downloads are from 2013. Web site documentation indicates data are updated more frequently via the web interface; not sure why the ftp archives are so old.  
   ftp://ftp.ncbi.nih.gov/repository/UniGene/
 * gene   
+  Updated daily.  
   ftp://ftp.ncbi.nlm.nih.gov/gene/DATA  
 Used to create organism specific sqlite dbs. We only keep gene2accession and gene2unigene mapping
 data extracted from both Entrez Gene and UniGene used to generate the probe to Entrez Gene mapping for individual chips.
 * goext  
+  Maps GO to external classification systems (other vocabularies).  
   http://www.geneontology.org/external2go  
-  EC number and GO ID mapping
 * ucsc  
+  Gets data for 13 organisms; source code ranges from 2010-present because genome update occur at different times.  
   ftp://hgdownload.cse.ucsc.edu/goldenPath/  
 * yeast  
   http://downloads.yeastgenome.org/
 * ensembl  
+  We get the fasta cdna and pep files.  
   ftp://ftp.ensembl.org/pub/current_fasta
 * plasmoDB   
-   http://plasmodb.org/common/downloads/release-25/Pfalciparum3D7/txt/
+  No automatic date detection on this one; file date and name must be set by hand in env.sh.  
+  http://plasmodb.org/common/downloads/release-25/Pfalciparum3D7/txt/
 * pfam   
+  Protein families represented by multiple sequence alignments.  
   ftp://ftp.ebi.ac.uk/pub/databases/Pfam/current_release  
 * inparanoid  
-  Last release was 2007. The code still needs to be run because it updates flybase.
+  We are frozen at version 6.1 (2007); it looks like the last version was 8.0 (2013).  
+  http://inparanoid.sbc.su.se/download/old_versions/History
+  Not sure it's worth updating at this point; probably better to find a more current replacement. The scripts in this directory update flybase which is still active.  
+  ftp://ftp.flybase.net/releases/current/precomputed_files/genes/
 
 ##### No longer downloaded:
 * KEGG.db  
+* inparanoid  
 * tair  
   ftp://ftp.arabidopsis.org
   This is not downloaded but the parse scripts are run. Last release was April 2015. Used to build db0 and OrgDb packages. Data are static but for Bioconductor 3.3 packages were rebuilt and reversioned. If another release doesn't come out before Fall 2016 ask on biocdevel if we want to keep this.
 
-#### Scripts  
-src_download.sh calls data-specific download.sh
+
