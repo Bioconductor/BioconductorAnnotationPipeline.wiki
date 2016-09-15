@@ -30,12 +30,12 @@ High-level steps:
     - modify GenomicFeatures/inst/script/makeTxDb.R as appropriate
     - run the portion of makeTerminalDBPkgs.R that generates the TxDbs
 
-### Propagated but not rebuilt:  
+#### Propagated but not rebuilt:  
 * all ChipDb, probe and cdf packages
 * KEGG.db  
 * inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
 
-### FIXME:  
+#### FIXME:  
 * tair needs work: the current parse script is broken; last data from April 2015
 * Marc's notes:  
   The .db0 packages need to be phased out in favor of using existing
