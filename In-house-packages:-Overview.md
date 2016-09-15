@@ -56,3 +56,8 @@ High-level steps:
   The update_individual.sh script appears to be outdated, and Jim MacDonald didn't
   run that one; it was intended to build all the individual affy
   ChipDb packages. Jim outlined how he built the ChipDb packages on the [SOP page]  (https://hedgehog.fhcrc.org/bioconductor/trunk/bioC/Docs/StandardOperatingProcedure/annotation-build-overview.Rmd).
+
+#### References
+Documentation from Marc and Jim:  
+https://hedgehog.fhcrc.org/bioconductor/trunk/bioC/Docs/StandardOperatingProcedure/annotation-release.Rmd
+https://hedgehog.fhcrc.org/bioconductor/trunk/bioC/Docs/StandardOperatingProcedure/annotation-build-overview.Rmd
