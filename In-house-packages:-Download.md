@@ -18,7 +18,7 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
   Maps GO to external classification systems (other vocabularies).  
   http://www.geneontology.org/external2go  
 * ucsc  
-  Gets data for 13 organisms; source code ranges from 2010-present because genome update occur at different times.  
+  Gets data for 13 organisms; source code ranges from 2010-present because genome update occur at different times.  NOTE: manually update env.sh with most current build (HGPSOURCEURL_* variable).
   ftp://hgdownload.cse.ucsc.edu/goldenPath/  
 * yeast  
   http://downloads.yeastgenome.org/
@@ -42,6 +42,6 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
 * inparanoid  
 * tair  
   ftp://ftp.arabidopsis.org
-  This is not downloaded but the parse scripts are run. Last release was April 2015. Used to build db0 and OrgDb packages. Data are static but for Bioconductor 3.3 packages were rebuilt and reversioned. If another release doesn't come out before Fall 2016 ask on biocdevel if we want to keep this.
+  Last download was April 2015 (TAIR10). Download script is not run but the parse and build are to run so the most current GO gets inserted. Last release was April 2015. Used to build db0 and OrgDb packages. Data are static but for Bioconductor 3.3 packages were rebuilt and reversioned. If another release doesn't come out before Fall 2016 ask on biocdevel if we want to keep this.
 
 
