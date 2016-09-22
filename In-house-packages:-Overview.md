@@ -9,9 +9,12 @@ Building of BSGenome, SNPlocs and XtraSNPlocs is done by Herve.
 The build system is based on a set of bash and R scripts, in various different directories that are called by the top-level master.sh script which calls sub-scripts.  
 High-level steps:  
 * data download and prep  
-    - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download),   [parse](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Parse) and build scripts.
+    - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download) scripts.  
+    - Save keggsrc.sqlite, KEGG.sqlite and chrloc.sqlite. These are no longer built but the data are still
+included in the chipsrc_* dbs.  
+    - Run the parse and build scripts.  
   The parse and build scripts output the chipsrc* and chipmapsrc*, and other intermediate sqlite dbs.
-  - Run map_counts/getdb.sh to check the quality of the intermediate sqlite dbs. This script counts tables in a subset of the chipsrc databases and numbers are compared to those from the last release; warnings are issued for discrepancies >10%.
+  - Run map_counts/getdb.sh to check the quality of the intermediate sqlite dbs. This script counts tables in a subset of the chipsrc databases and numbers are recorded in the existing map_counts.sqlite and compared to those from the last release; warnings are issued for discrepancies >10%. Good idea to check map_counts.sqlite into svn to have a record of data loss / gain over the releases.
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s 
