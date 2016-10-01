@@ -19,7 +19,29 @@ included in the chipsrc_* dbs.
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s 
-    - build and check AnnotationForge, AnnotationDbi
+    - build and check AnnotationForge against new db0s
+    - chipmapsrc_*.sqlite for mouse should have 8 tables:
+```
+> dbListTables(con)
+[1] "EGList"             "accession"          "accession_unigene" 
+[4] "image_acc_from_uni" "metadata"           "refseq"            
+[7] "sqlite_stat1"       "unigene"     
+```
+    - chipsrc_*.sqlite for mouse should have 32 tables:
+```
+> dbListTables(con2)
+ [1] "accessions"            "chrlengths"            "chromosome_locations" 
+ [4] "chromosomes"           "cytogenetic_locations" "ec"                   
+ [7] "ensembl"               "ensembl2ncbi"          "ensembl_prot"         
+[10] "ensembl_trans"         "gene_info"             "gene_synonyms"        
+[13] "genes"                 "go_bp"                 "go_bp_all"            
+[16] "go_cc"                 "go_cc_all"             "go_mf"                
+[19] "go_mf_all"             "kegg"                  "map_counts"           
+[22] "map_metadata"          "metadata"              "mgi"                  
+[25] "ncbi2ensembl"          "pfam"                  "prosite"              
+[28] "pubmed"                "refseq"                "sqlite_stat1"         
+[31] "unigene"               "uniprot"   
+```
     - NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
 * OrgDb, PFAM.db, GO.db packages:
     - install the new db0 packages
