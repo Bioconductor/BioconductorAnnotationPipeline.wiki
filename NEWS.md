@@ -1,7 +1,6 @@
-This NEWS file contains release-specific notes, requests and observations.
+# NEWS contains release-specific notes, requests and observations.
 
-* Bioconductor 3.5:
-
+## Bioconductor 3.5:
 - unigene data are old: last modified dates are <= 2013 and AFAICT there are no new data available
 - plasmodb data need to be updated: We are using release 28 (March 2016) and the most current is version 31 (March 2017). We use version 28 because that is the last time the PlasmoDB-28_Pfalciparum3D7Gene.txt file was provided and that's what the code is set up to parse. I don't see a clear replacement - the information might be available in another file in the directory but it will take some investigation.
 - tair is static; would be good to find another source
@@ -12,16 +11,15 @@ This NEWS file contains release-specific notes, requests and observations.
 keggpathway2gene = kegglink(species, "pathway") ## result has entrezgene id
 ```
 
-Requests we have not incorporated:
-- Add deprecated gene ids from gene_history file (Jenny Drnevich)
+- Requests we have not incorporated:
+ -- Add deprecated gene ids from gene_history file (Jenny Drnevich)
 
-* Bioconductor 3.4:
-  - deprecate MAPCOUNTS in reactome.db?
-  - add warning to IPI documentation in db0 and OrgDbs:  
-    Instead of removing IPI, the man pages were updated to inform that the database closed in 2011 and RefSeq and EnsemblProt should be used instead.
-
-    Notes from Jim MacDonald:  
-    IPI was a database of protein IDs maintained by Embl-Ebi that was
+## Bioconductor 3.4:
+- deprecate MAPCOUNTS in reactome.db?
+- add warning to IPI documentation in db0 and OrgDbs:  
+  Instead of removing IPI, the man pages were updated to inform that the database closed in 2011 and RefSeq and EnsemblProt should be used instead.
+- Notes from Jim MacDonald:  
+  IPI was a database of protein IDs maintained by Embl-Ebi that was
 closed in 2011, since there are already RefSeq and EnsemblProt
 IDs. These IDs are still part of the PFAM and Prosite tables in human,
 mouse, rat, zebrafish, bovine, and chicken db0 packages. Ideally we
@@ -30,7 +28,7 @@ table columns existing. Right now there is a script that simply takes
 the data from the previous db0 databases and puts it into the new
 version.  
 
-* Bioconductor 3.3:  
+## Bioconductor 3.3:  
   - Packages built: db0, OrgDb, TxDb, OrganismDb, PFAM, ...
   - Packages propagated but not rebuilt: all microarray packages (ChipDb, cdf, probe), KEGG, tair, Inparanoid
   - deprecated MAPCOUNTS for ChipDb packages:  
