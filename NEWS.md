@@ -11,7 +11,7 @@
 keggpathway2gene = kegglink(species, "pathway") ## result has entrezgene id
 ```
 
-- Requests we have not incorporated:
+- Requests we have not incorporated:  
   -- Add deprecated gene ids from gene_history file (Jenny Drnevich)
 
 ## Bioconductor 3.4:
