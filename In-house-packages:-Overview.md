@@ -10,14 +10,14 @@ The build system is based on a set of bash and R scripts, in various different d
 High-level steps:  
 * data download, parse, build
     - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download) scripts.  
-    - Save keggsrc.sqlite, KEGG.sqlite. These are no longer built but the data are still
-included in the chipsrc_* dbs.  
+
     - Run the parse scripts:  
       src_parse.sh calls data-specific getsrc.sh which calls srcdb.sql. This step generally parses the downloaded data and in some cases creates dbs to be used in the build step, e.g., ensembl.sqlite.
+    - Before starting the build scripts, remove old sqlite files from the /db directory. Save keggsrc.sqlite, KEGG.sqlite - these are no longer built but the data are included in the chipsrc_* dbs. Also save metadata.sqlite.
     - Run the build scripts:  
       src_build.sh calls data-specif getdb.sh and temp_metadata.sql. Outputs from the build step are the chipsrc* and chipmapsrc* sqlite dbs.
     - Run copyLatest.sh to insert bd schema version in GO, PFAM, KEGG and YEAST dbs.  
-    - Run map_counts/getdb.sh to check the quality of the intermediate sqlite dbs. This script counts tables in a subset of the chipsrc databases and numbers are recorded in the existing map_counts.sqlite and compared to those from the last release; warnings are issued for discrepancies >10%. Good idea to check map_counts.sqlite into svn to have a record of data loss / gain over the releases.
+    - Run map_counts/getdb.sh to check the quality of the intermediate sqlite dbs. This script counts tables in a subset of the chipsrc databases and numbers are recorded in the existing map_counts.sqlite and compared to those from the last release; warnings are issued for discrepancies >10%. Good idea to keep map_counts.sqlite under version control so we have a record of data loss / gain over the releases.
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s 
