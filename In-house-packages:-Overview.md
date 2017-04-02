@@ -17,6 +17,7 @@ High-level steps:
       src_build.sh calls data-specif getdb.sh and temp_metadata.sql. Outputs from the build step are the chipsrc* and chipmapsrc* sqlite dbs.
     - Run copyLatest.sh to insert bd schema version in GO, PFAM, KEGG and YEAST dbs.  
     - Run map_counts/getdb.sh to check the quality of the intermediate sqlite dbs. This script counts tables in a subset of the chipsrc databases and numbers are recorded in the existing map_counts.sqlite and compared to those from the last release; warnings are issued for discrepancies >10%. Good idea to keep map_counts.sqlite under version control so we have a record of data loss / gain over the releases.
+    - Commit code changes to git; do not add data files.
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s 
