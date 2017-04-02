@@ -10,10 +10,9 @@ The build system is based on a set of bash and R scripts, in various different d
 High-level steps:  
 * data download, parse, build
     - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download) scripts.  
-
+    - Remove old dbs from the db/ directory; save only metadata.sqlite (also under version control in case you delete it). Do not remove any files from db/ once you start parsing. Products sent there are either needed in a subsequent step or may be the final product. 
     - Run the parse scripts:  
-      src_parse.sh calls data-specific getsrc.sh which calls srcdb.sql. This step generally parses the downloaded data and in some cases creates dbs to be used in the build step, e.g., ensembl.sqlite.
-    - Before starting the build scripts, remove old sqlite files from the /db directory. Save keggsrc.sqlite, KEGG.sqlite - these are no longer built but the data are included in the chipsrc_* dbs. Also save metadata.sqlite.
+      src_parse.sh calls data-specific getsrc.sh which calls srcdb.sql. This step generally parses the downloaded data and in some cases creates dbs to be used in the build step, e.g., ensembl.sqlite and in other cases produces the final db product, e.g., PFAM.sqlite.
     - Run the build scripts:  
       src_build.sh calls data-specif getdb.sh and temp_metadata.sql. Outputs from the build step are the chipsrc* and chipmapsrc* sqlite dbs.
     - Run copyLatest.sh to insert bd schema version in GO, PFAM, KEGG and YEAST dbs.  
