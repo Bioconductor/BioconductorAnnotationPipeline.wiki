@@ -16,7 +16,7 @@ keggpathway2gene = kegglink(species, "pathway") ## result has entrezgene id
   https://support.bioconductor.org/p/92040/. 
   As a work around we used the 87 archives to get the correct entrezgene ids in 
   https://github.com/Bioconductor/BioconductorAnnotationPipeline/blob/master/annosrc/ensembl/script/bindb.R#L253. 
-  The host should be pointed back to www.ensembl.org for building the next release.:w
+  The host should be pointed back to www.ensembl.org for building the next release.
 
 ## Bioconductor 3.4:
 - deprecate MAPCOUNTS in reactome.db?
