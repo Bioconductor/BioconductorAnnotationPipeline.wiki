@@ -14,11 +14,11 @@ High-level steps:
     - Run the parse scripts:  
       src_parse.sh calls data-specific getsrc.sh which calls srcdb.sql. This step generally parses the downloaded data and in some cases creates dbs to be used in the build step, e.g., ensembl.sqlite and in other cases produces the final db product, e.g., PFAM.sqlite. AFAICT these files are created after parse and should not be removed:  
       * go -> gosrcsrc.sqlite
-      -- gene -> genesrc.sqlite
-      -- ucsc -> gpsrc.sqlite
-      -- plasmodb -> plasmoDBsrc.sqlite
-      -- ensembl -> ensembl.sqlite
-      -- pfam -> PFAM.sqlite
+      * gene -> genesrc.sqlite
+      * ucsc -> gpsrc.sqlite
+      * plasmodb -> plasmoDBsrc.sqlite
+      * ensembl -> ensembl.sqlite
+      * pfam -> PFAM.sqlite
     - Run the build scripts:  
       src_build.sh calls data-specif getdb.sh and temp_metadata.sql. Outputs from the build step are the chipsrc* and chipmapsrc* sqlite dbs.
     - Run copyLatest.sh to insert bd schema version in GO, PFAM, KEGG and YEAST dbs.  
