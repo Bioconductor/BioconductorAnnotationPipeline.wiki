@@ -10,7 +10,6 @@
 ```
 keggpathway2gene = kegglink(species, "pathway") ## result has entrezgene id
 ```
-
 - Requests we have not incorporated:  
   - Add deprecated gene ids from gene_history file (Jenny Drnevich)
 - biomaRt ensembl marts were non-functional at the time of building the BioC3.5 annotations:
@@ -18,7 +17,6 @@ keggpathway2gene = kegglink(species, "pathway") ## result has entrezgene id
   As a work around we used the 87 archives to get the correct entrezgene ids in 
   https://github.com/Bioconductor/BioconductorAnnotationPipeline/blob/master/annosrc/ensembl/script/bindb.R#L253
   The host should be pointed back to www.ensembl.org for building the next release.:w
-
 
 ## Bioconductor 3.4:
 - deprecate MAPCOUNTS in reactome.db?
