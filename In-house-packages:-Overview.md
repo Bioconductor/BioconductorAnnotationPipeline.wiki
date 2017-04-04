@@ -12,7 +12,7 @@ High-level steps:
     - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download) scripts.  
     - Remove old dbs from the db/ directory; save only metadata.sqlite (also under version control in case you delete it). Do not remove any files from db/ once you start parsing. Products sent there are either needed in a subsequent step or may be the final product. 
     - Run the parse scripts:  
-      src_parse.sh calls data-specific getsrc.sh which calls srcdb.sql. This step generally parses the downloaded data and in some cases creates dbs to be used in the build step, e.g., ensembl.sqlite and in other cases produces the final db product, e.g., PFAM.sqlite. AFAICT these files are created after parse and should not be removed:
+      src_parse.sh calls data-specific getsrc.sh which calls srcdb.sql. This step generally parses the downloaded data and in some cases creates dbs to be used in the build step, e.g., ensembl.sqlite and in other cases produces the final db product, e.g., PFAM.sqlite. AFAICT these files are created after parse and should not be removed:  
       -- go -> gosrcsrc.sqlite
       -- gene -> genesrc.sqlite
       -- ucsc -> gpsrc.sqlite
