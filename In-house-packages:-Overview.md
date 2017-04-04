@@ -22,6 +22,7 @@ High-level steps:
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s 
     - build and check AnnotationForge against new db0s
+    - NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
     - chipmapsrc_*.sqlite for mouse should have 8 tables:
 ```
 > dbListTables(con)
@@ -44,7 +45,7 @@ High-level steps:
 [28] "pubmed"                "refseq"                "sqlite_stat1"         
 [31] "unigene"               "uniprot"   
 ```
-- NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
+
 * OrgDb, PFAM.db, GO.db packages:
     - install the new db0 packages
     - modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
