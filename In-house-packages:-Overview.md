@@ -44,9 +44,7 @@ High-level steps:
 [28] "pubmed"                "refseq"                "sqlite_stat1"         
 [31] "unigene"               "uniprot"   
 ```
-
-
-    - NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
+- NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
 * OrgDb, PFAM.db, GO.db packages:
     - install the new db0 packages
     - modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
