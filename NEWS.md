@@ -1,4 +1,4 @@
-# NEWS contains release-specific notes, requests and observations.
+NEWS contains release-specific notes, requests and observations.
 
 ## Bioconductor 3.5:
 - unigene data are old: last modified dates are <= 2013 and AFAICT there are no new data available
