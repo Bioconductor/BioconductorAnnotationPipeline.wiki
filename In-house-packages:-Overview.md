@@ -28,15 +28,16 @@ High-level steps:
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s 
     - build and check AnnotationForge against new db0s
-    - NOTE: IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
-    - chipmapsrc_*.sqlite for mouse should have 8 tables:
+    - IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
+    - spot check: 
+chipmapsrc_*.sqlite for mouse should have 8 tables:
 ```
 > dbListTables(con)
 [1] "EGList"             "accession"          "accession_unigene" 
 [4] "image_acc_from_uni" "metadata"           "refseq"            
 [7] "sqlite_stat1"       "unigene"     
 ```
-    - chipsrc_*.sqlite for mouse should have 32 tables:
+chipsrc_*.sqlite for mouse should have 32 tables:
 ```
 > dbListTables(con2)
  [1] "accessions"            "chrlengths"            "chromosome_locations" 
