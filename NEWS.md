@@ -10,16 +10,16 @@ NEWS contains release-specific notes, requests and observations.
 ```
 keggpathway2gene = kegglink(species, "pathway") ## result has entrezgene id
 ```
-- Requests we have not incorporated:  
-  - Add deprecated gene ids from gene_history file (Jenny Drnevich)
+
 - biomaRt ensembl marts were non-functional at the time of building the BioC3.5 annotations:
   https://support.bioconductor.org/p/92040/. 
   As a work around we used the 87 archives to get the correct entrezgene ids in 
   https://github.com/Bioconductor/BioconductorAnnotationPipeline/blob/master/annosrc/ensembl/script/bindb.R#L253. 
   The host should be pointed back to www.ensembl.org for building the next release.
+- Request we have not yest incorporated: Add deprecated gene ids from gene_history file (Jenny Drnevich)
+- deprecate MAPCOUNTS in reactome.db?
 
 ## Bioconductor 3.4:
-- deprecate MAPCOUNTS in reactome.db?
 - add warning to IPI documentation in db0 and OrgDbs:  
   Instead of removing IPI, the man pages were updated to inform that the database closed in 2011 and RefSeq and EnsemblProt should be used instead.
 - Notes from Jim MacDonald:  
