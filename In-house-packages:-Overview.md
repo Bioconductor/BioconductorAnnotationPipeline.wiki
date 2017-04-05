@@ -29,7 +29,7 @@ High-level steps:
     - build and check db0s 
     - build and check AnnotationForge against new db0s
     - IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
-    - spot check: 
+    - spot check:   
 chipmapsrc_*.sqlite for mouse should have 8 tables:
 ```
 > dbListTables(con)
