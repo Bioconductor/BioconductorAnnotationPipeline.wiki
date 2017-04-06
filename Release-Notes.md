@@ -1,5 +1,3 @@
-NEWS contains release-specific notes, requests and observations.
-
 ## Bioconductor 3.5:
 - unigene data are old: last modified dates are <= 2013 and AFAICT there are no new data available
 - plasmodb data need to be updated: We are using release 28 (March 2016) and the most current is version 31 (March 2017). We use version 28 because that is the last time the PlasmoDB-28_Pfalciparum3D7Gene.txt file was provided and that's what the code is set up to parse. I don't see a clear replacement - the information might be available in another file in the directory but it will take some investigation.
