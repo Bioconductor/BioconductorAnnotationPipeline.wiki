@@ -1,4 +1,4 @@
-Code in this package builds a set of OrdDb, ChipDb, probe, cdf and TxDb packages. BSGenome, SNPlocs and XtraSNPlocs packages are built by Herve.
+Code in this package builds the db0, OrdDb, ChipDb, probe, cdf and TxDb packages. As of Bioconductor 3.5 we only build db0, OrgDb, TxDb, GO.db and PFAM.db. BSGenome, SNPlocs and XtraSNPlocs packages are built by Herve.
 
 #### Script overview: 
 
