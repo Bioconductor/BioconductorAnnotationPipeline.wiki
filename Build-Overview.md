@@ -1,5 +1,3 @@
-#### What is built: 
-
 Code in this package builds a set of OrdDb, ChipDb, probe, cdf and TxDb packages. BSGenome, SNPlocs and XtraSNPlocs packages are built by Herve.
 
 #### Script overview: 
