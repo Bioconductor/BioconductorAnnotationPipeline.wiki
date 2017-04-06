@@ -1,8 +1,6 @@
-#### Overview: 
+#### What is built: 
 
-Code in this package builds a set of OrdDb, ChipDb, probe, cdf and TxDb packages. As of Bioconductor 3.3 we propagate but no longer build microarray packages (ChipDb, probe, cdf).
-
-Building of BSGenome, SNPlocs and XtraSNPlocs is done by Herve.
+Code in this package builds a set of OrdDb, ChipDb, probe, cdf and TxDb packages. BSGenome, SNPlocs and XtraSNPlocs packages are built by Herve.
 
 #### Script overview: 
 
@@ -60,7 +58,7 @@ chipsrc_*.sqlite for mouse should have 32 tables:
     - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs, PFAM.db and GO.db
     - install the most current GO.db before building and checking OrgDbs
 * reactome.db
-    - build according to the README in the reactome/ directory
+    - This package is contributed by Willem Ligtenberg. We download files from www.reactome.org and add a few tables to Willem's db. Full details in the reactome/README.
 * testing
     - build and check AnnotationDbi and AnnotationForge against the new OrgDdbs, PFAM.db, GO.db and reactome.db
 * TxDb packages:
@@ -70,25 +68,26 @@ chipsrc_*.sqlite for mouse should have 32 tables:
 #### Propagated but not rebuilt:  
 * all ChipDb, probe and cdf packages
 * KEGG.db  
-* inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
+* inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb)):w
 
-#### FIXME:  
-* tair needs work: the current parse script is broken; last data from April 2015
-* Marc's notes:  
+#### FIXMEs:
+* uniprot, unigene, and inparanoid are static and AFAIK there are no replacements
+* tair: current parse script is broken so we are still using data from April 2015; can we find these data from another source?
+* kegg is static: investigate using KEGGREST instead
+* Marc's notes on db0s:  
   The .db0 packages need to be phased out in favor of using existing
   org packages (many of which can now be retrieved from the
   AnnotationHub) and the new makeChipPackage() function.
-* ANNDBPKG_INDEX.TXT in AnnotationForge/inst/exdtat/GentlemanLab has hard-coded versions for (all?) packages.
 * Should IPI identifiers be removed from the pfam and prosite tables of chipsrc sqlite dbs for human,
   mouse, rat, zebrafish, bovine, and chicken? IPI was a database of protein IDs maintained by 
   Embl-Ebi that was closed in 2011; replacements are RefSeq and EnsemblProt IDs.
-* new solution for tRNAs:  
-  Marc's notes in makeTerminalDBPkgs:
-  this last script is out of repair (but we need a new solution for tRNAs anyways)
+* Marc's notes on tRNAs:  
+  Fom makeTerminalDBPkgs:
+  "... this last script is out of repair (but we need a new solution for tRNAs anyways)
   source(system.file("script","maketRNAFDb.R", package="GenomicFeatures"))
   TODO: I need to edit the following script so that it makes it in the TxDbOutDir...
   I think this has been superceded by something better (AnnotationHub)
-  source(system.file("script","maketRNAFDb.R", package="GenomicFeatures"))  
+  source(system.file("script","maketRNAFDb.R", package="GenomicFeatures")) ... " 
 * old scripts
   The update_individual.sh script appears to be outdated, and Jim MacDonald didn't
   run that one; it was intended to build all the individual affy
