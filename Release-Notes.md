@@ -1,24 +1,18 @@
 ## Bioconductor 3.5:
-- unigene data are old: last modified dates are <= 2013 and AFAICT there are no new data available
 - plasmodb data need to be updated: We are using release 28 (March 2016) and the most current is version 31 (March 2017). We use version 28 because that is the last time the PlasmoDB-28_Pfalciparum3D7Gene.txt file was provided and that's what the code is set up to parse. I don't see a clear replacement - the information might be available in another file in the directory but it will take some investigation.
-- tair is static; would be good to find another source
-- inparanoid is static
-- uniprot is static
-- kegg is static: Investigate using KEGGREST package instead.
 ```
 keggpathway2gene = kegglink(species, "pathway") ## result has entrezgene id
 ```
-
 - biomaRt ensembl marts were non-functional at the time of building the BioC3.5 annotations:
   https://support.bioconductor.org/p/92040/. 
   As a work around we used the 87 archives to get the correct entrezgene ids in 
   https://github.com/Bioconductor/BioconductorAnnotationPipeline/blob/master/annosrc/ensembl/script/bindb.R#L253. 
   The host should be pointed back to www.ensembl.org for building the next release.
-- Request we have not yest incorporated: Add deprecated gene ids from gene_history file (Jenny Drnevich)
+- Request we have not incorporated: Add deprecated gene ids from gene_history file (Jenny Drnevich)
 - deprecate MAPCOUNTS in reactome.db?
 
 ## Bioconductor 3.4:
-- add warning to IPI documentation in db0 and OrgDbs:  
+- Added warning to IPI documentation in db0 and OrgDbs:  
   Instead of removing IPI, the man pages were updated to inform that the database closed in 2011 and RefSeq and EnsemblProt should be used instead.
 - Notes from Jim MacDonald:  
   IPI was a database of protein IDs maintained by Embl-Ebi that was
