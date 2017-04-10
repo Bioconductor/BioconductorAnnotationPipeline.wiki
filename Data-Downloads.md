@@ -43,5 +43,7 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
 * tair  
   ftp://ftp.arabidopsis.org
   Last download was April 2015 (TAIR10). Download script is not run but the parse and build are to run so the most current GO gets inserted. Last release was April 2015. Used to build db0 and OrgDb packages. Data are static but for Bioconductor 3.3 packages were rebuilt and reversioned. If another release doesn't come out before Fall 2016 ask on biocdevel if we want to keep this.
+* KEGG
+  KEGG data are no longer available for download. Look into replacing it with KEGGREST package.
 
 
