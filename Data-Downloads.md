@@ -1,19 +1,15 @@
-This page describes the data downloaded to make the annotations and attempt to identify which are current or stale. The sections below are named the same as the code directory that holds the scripts.
+This page describes the data downloaded to make the annotations. The sections below are named the same as the code directory that holds the scripts and are called from src_download.sh.
 
 #### Scripts  
 The src_download.sh script is the 'master' script which calls all data-specific (e.g., go, gene, ensembl, ...) download.sh scripts. It's best to run one data type at a time and comment out the rest. If a data type completes, confirm new data have been downloaded in the data-specific directory. If no new data were downloaded, check the timestamp on web site against the *SOURCEDATE variable in data-specific env.sh.
 
 #### Data directories:
-* blast2go  
-  Scripts in the blast2go/ directory are only run in the build stage - not download or parse. At some point the change was made to get the data from the UniProt site instead of the blast2go site. Data are now downloaded from UniProt and processed on-the-fly in the byPassBlast2GoAndInsteadUseUniProt.R script.
 * go  
   Appears to be current, now updated weekly at  
   ftp://ftp.geneontology.org/pub/go/godatabase/archive/latest-lite/
 * unigene  
   Last downloads are from 2013. Web site documentation indicates data are updated more frequently via the web interface; not sure why the ftp archives are so old.  
   ftp://ftp.ncbi.nih.gov/repository/UniGene/
-* uniprot
-  Scripts in this directory are only run in the build stage (not download or parse). No data are downloaded but uniprot.ws is used to get UniProt, pfam and prosite ids. pfam and prosite tables are added to chipsrc_*.sqlite; IPI data are taken from old chipsrc_*.sqlite files. 
 * gene   
   Updated daily.  
   ftp://ftp.ncbi.nlm.nih.gov/gene/DATA  
@@ -43,7 +39,8 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
   ftp://ftp.flybase.net/releases/current/precomputed_files/genes/
 
 #### Inactive data:
-* KEGG.db  
+* KEGG
+* uniprot
 * inparanoid  
 * tair  
   ftp://ftp.arabidopsis.org
