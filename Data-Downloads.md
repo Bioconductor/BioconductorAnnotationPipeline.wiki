@@ -29,6 +29,9 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
 * plasmoDB   
   No automatic date detection on this one; file date and name must be set by hand in env.sh.  
   http://plasmodb.org/common/downloads/release-25/Pfalciparum3D7/txt/
+
+  We are using release 28 (March 2016) and the most current is version 31 (March 2017). We use version 28 because that is the last time the PlasmoDB-28_Pfalciparum3D7Gene.txt file was provided and that's what the code is set up to parse. I don't see a clear replacement - the information might be available in another file in the directory but it will take some investigation. 
+
 * pfam   
   Protein families represented by multiple sequence alignments.  
   ftp://ftp.ebi.ac.uk/pub/databases/Pfam/current_release  
