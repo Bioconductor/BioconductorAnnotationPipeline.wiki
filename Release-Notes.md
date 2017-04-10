@@ -9,7 +9,7 @@
   https://github.com/Bioconductor/BioconductorAnnotationPipeline/blob/master/annosrc/ensembl/script/bindb.R#L253. 
   The host should be pointed back to www.ensembl.org for building the next release.
 - Request we have not incorporated: Add deprecated gene ids from gene_history file (Jenny Drnevich)
-- deprecate MAPCOUNTS in reactome.db?
+- Willem now builds the full reactome.db. We sent him Marc's scripts that add maps to his original db; now he runs both sets of scripts and the db we get from him is the final one.
 
 ## Bioconductor 3.4:
 - Added warning to IPI documentation in db0 and OrgDbs:  
