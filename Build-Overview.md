@@ -56,7 +56,8 @@ chipsrc_*.sqlite for mouse should have 32 tables:
     - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs, PFAM.db and GO.db
     - install the most current GO.db before building and checking OrgDbs
 * reactome.db
-    - This package is contributed by Willem Ligtenberg. We download files from www.reactome.org and add a few tables to Willem's db. Full details in the reactome/README.
+    - This package is contributed by Willem Ligtenberg. We download files from www.reactome.org and add a few tables to Willem's db. Full details in the reactome/README. 
+NOTE: As of Bioconductor 3.5, Willem has been building the full package. He was sent Marc's scripts and he now runs these in addtion to his own. There is no longer any need for us to do anything to the reactome.db package.
 * testing
     - build and check AnnotationDbi and AnnotationForge against the new OrgDdbs, PFAM.db, GO.db and reactome.db
 * TxDb packages:
@@ -66,7 +67,7 @@ chipsrc_*.sqlite for mouse should have 32 tables:
 #### Propagated but not rebuilt:  
 * all ChipDb, probe and cdf packages
 * KEGG.db  
-* inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb)):w
+* inparanoid dbs (8 of them [here](http://www.bioconductor.org/packages/release/BiocViews.html#___InparanoidDb))
 
 #### FIXMEs:
 * uniprot, unigene, and inparanoid are static and AFAIK there are no replacements
