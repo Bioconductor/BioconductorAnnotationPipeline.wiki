@@ -3,7 +3,9 @@ This page describes the data downloaded to make the annotations and attempt to i
 #### Scripts  
 The src_download.sh script is the 'master' script which calls all data-specific (e.g., go, gene, ensembl, ...) download.sh scripts. It's best to run one data type at a time and comment out the rest. If a data type completes, confirm new data have been downloaded in the data-specific directory. If no new data were downloaded, check the timestamp on web site against the *SOURCEDATE variable in data-specific env.sh.
 
-#### Active downloads:
+#### Data directories:
+* blast2go  
+  Scripts in the blast2go/ directory are only run in the build stage - not download or parse. At some point the change was made to get the data from the UniProt site instead of the blast2go site. Data are now downloaded from UniProt and processed on-the-fly in the byPassBlast2GoAndInsteadUseUniProt.R script.
 * go  
   Appears to be current, now updated weekly at  
   ftp://ftp.geneontology.org/pub/go/godatabase/archive/latest-lite/
