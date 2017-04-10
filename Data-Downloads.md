@@ -1,14 +1,17 @@
-#### Scripts  
-Run src_download.sh which calls data-specific (e.g., go, gene, ensembl, ...) download.sh. Probably best to run one data type at a time and comment out the rest. If a data type completes, confirm new data has been downloaded in the data-specific directory. If no new data were downloaded, check the timestamp on web site against the *SOURCEDATE variable in data-specific env.sh.
+This page describes the data downloaded to make the annotations and attempt to identify which are current or stale. The sections below are named the same as the code directory that holds the scripts.
 
-#### Resources  
-##### Current downloads:
+#### Scripts  
+The src_download.sh script is the 'master' script which calls all data-specific (e.g., go, gene, ensembl, ...) download.sh scripts. It's best to run one data type at a time and comment out the rest. If a data type completes, confirm new data have been downloaded in the data-specific directory. If no new data were downloaded, check the timestamp on web site against the *SOURCEDATE variable in data-specific env.sh.
+
+#### Active downloads:
 * go  
   Appears to be current, now updated weekly at  
   ftp://ftp.geneontology.org/pub/go/godatabase/archive/latest-lite/
 * unigene  
   Last downloads are from 2013. Web site documentation indicates data are updated more frequently via the web interface; not sure why the ftp archives are so old.  
   ftp://ftp.ncbi.nih.gov/repository/UniGene/
+* uniprot
+  Scripts in this directory are only run in the build stage (not download or parse). No data are downloaded but uniprot.ws is used to get UniProt, pfam and prosite ids. pfam and prosite tables are added to chipsrc_*.sqlite; IPI data are taken from old chipsrc_*.sqlite files. 
 * gene   
   Updated daily.  
   ftp://ftp.ncbi.nlm.nih.gov/gene/DATA  
@@ -37,7 +40,7 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
   Not sure it's worth updating at this point; probably better to find a more current replacement. The scripts in this directory update flybase which is still active.  
   ftp://ftp.flybase.net/releases/current/precomputed_files/genes/
 
-##### No longer downloaded:
+#### Inactive data:
 * KEGG.db  
 * inparanoid  
 * tair  
