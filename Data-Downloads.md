@@ -36,12 +36,7 @@ data extracted from both Entrez Gene and UniGene used to generate the probe to E
   We are frozen at version 6.1 (2007); it looks like the last version was 8.0 (2013).  
   http://inparanoid.sbc.su.se/download/old_versions/History
   Not sure it's worth updating at this point; probably better to find a more current replacement. The scripts in this directory update flybase which is still active.  
-  ftp://ftp.flybase.net/releases/current/precomputed_files/genes/
-
-#### Inactive data:
-* KEGG
-* uniprot
-* inparanoid  
+  ftp://ftp.flybase.net/releases/current/precomputed_files/genes/ 
 * tair  
   ftp://ftp.arabidopsis.org
   Last download was April 2015 (TAIR10). Download script is not run but the parse and build are to run so the most current GO gets inserted. Last release was April 2015. Used to build db0 and OrgDb packages. Data are static but for Bioconductor 3.3 packages were rebuilt and reversioned. If another release doesn't come out before Fall 2016 ask on biocdevel if we want to keep this.
