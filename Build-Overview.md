@@ -5,7 +5,7 @@ Code in this package builds the db0, OrgDb, PFAM, GO, KEGG, ChipDb, probe, cdf a
 The build system is based on a set of bash and R scripts, in various different directories that are called by the top-level master.sh script which calls sub-scripts.  
 High-level steps:  
 * data download, parse, build
-    - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/In-house-packages:-Download) scripts.  
+    - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/Data-Downloads) scripts.  
     - Remove old dbs from the db/ directory; save only metadata.sqlite (also under version control in case you delete it). Do not remove any files from db/ once you start parsing. Products sent there are either needed in a subsequent step or may be the final product. 
     - Run the parse scripts:  
       src_parse.sh calls data-specific getsrc.sh which calls srcdb.sql. This step generally parses the downloaded data and in some cases creates dbs to be used in the build step, e.g., ensembl.sqlite and in other cases produces the final db product, e.g., PFAM.sqlite. AFAICT these files are created after parse and should not be removed:  
