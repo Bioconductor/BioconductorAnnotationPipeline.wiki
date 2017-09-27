@@ -23,7 +23,7 @@ High-level steps:
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
     - build and check db0s
-    - If everything is okay, install the db0 packages.
+    - if everything is okay, install the db0 packages.
     - build and check AnnotationForge against new db0s
     - IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
     - spot check:   
