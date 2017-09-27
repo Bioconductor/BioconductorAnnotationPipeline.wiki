@@ -22,7 +22,8 @@ High-level steps:
     - Commit all code changes to git; do not add data files.
 * db0 packages:  
     - makeDbZeros.R creates db0 packages by calling out to AnnotationForge::sqlForge_wrapBaseDBPkgs.R.
-    - build and check db0s 
+    - build and check db0s
+    - If everything is okay, install the db0 packages.
     - build and check AnnotationForge against new db0s
     - IPI are added to chipsrc*.sqlite pfam and prosite tables in uniprot/processDataForBuild.R
     - spot check:   
