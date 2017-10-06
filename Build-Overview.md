@@ -55,16 +55,16 @@ chipsrc_*.sqlite for mouse should have 32 tables:
     - Modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
       for the version and potentially the path to the sqlite file.
     - Install the modified AnnotationForge. This must be done before building the OrgDb, PFAM and GO db packages because the new versions are in the template in AnnotationForge that was just modified.
-    - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs, PFAM.db and GO.db
-    - install the most current GO.db before building and checking OrgDbs
+    - Run the portion of makeTerminalDBPkgs.R that generates the OrgDbs, PFAM.db and GO.db
+    - Install the most current GO.db before building and checking OrgDbs
 * reactome.db
     - This package is contributed by Willem Ligtenberg. We download files from www.reactome.org and add a few tables to Willem's db. Full details in the reactome/README. 
 NOTE: As of Bioconductor 3.5, Willem has been building the full package. He was sent Marc's scripts and he now runs these in addtion to his own. There is no longer any need for us to do anything to the reactome.db package.
 * testing
-    - build and check AnnotationDbi and AnnotationForge against the new OrgDdbs, PFAM.db, GO.db and reactome.db
+    - Build and check AnnotationDbi and AnnotationForge against the new OrgDdbs, PFAM.db, GO.db and reactome.db
 * TxDb packages:
-    - modify GenomicFeatures/inst/script/makeTxDb.R as appropriate
-    - run the portion of makeTerminalDBPkgs.R that generates the TxDbs
+    - Modify GenomicFeatures/inst/script/makeTxDb.R as appropriate
+    - Run the portion of makeTerminalDBPkgs.R that generates the TxDbs
 
 #### Propagated but not rebuilt:  
 * all ChipDb, probe and cdf packages
