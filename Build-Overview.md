@@ -51,9 +51,10 @@ chipsrc_*.sqlite for mouse should have 32 tables:
 ```
 
 * OrgDb, PFAM.db, GO.db packages:
-    - install the new db0 packages
-    - modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
+    - Install the new db0 packages
+    - Modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
       for the version and potentially the path to the sqlite file.
+    - Install the modified AnnotationForge. This must be done before building the OrgDb, PFAM and GO db packages because the new versions are in the template in AnnotationForge that was just modified.
     - run the portion of makeTerminalDBPkgs.R that generates the OrgDbs, PFAM.db and GO.db
     - install the most current GO.db before building and checking OrgDbs
 * reactome.db
