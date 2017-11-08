@@ -51,7 +51,6 @@ chipsrc_*.sqlite for mouse should have 32 tables:
 ```
 
 * OrgDb, PFAM.db, GO.db packages:
-    - Install the new db0 packages
     - Modify AnnotationForge/inst/extdata/Gentlemanlab/ANNDBPKG-INDEX.TXT
       for the version and potentially the path to the sqlite file.
     - Install the modified AnnotationForge. This must be done before building the OrgDb, PFAM and GO db packages because the new versions are in the template in AnnotationForge that was just modified.
