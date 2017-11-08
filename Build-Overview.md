@@ -65,6 +65,10 @@ NOTE: As of Bioconductor 3.5, Willem has been building the full package. He was 
     - Modify GenomicFeatures/inst/script/makeTxDb.R as appropriate
     - Run the portion of makeTerminalDBPkgs.R that generates the TxDbs
 
+#### Version bumps:
+
+At this time, the project does not have universal guidelines for the versioning of annotation packages, however, we want to develop a systematic approach to version bumps for the packages we generate. Starting with BioC 3.6, we will bump the 'y' portion of the 'x.y.z' version for the annotations packages generated from these scripts, e.g., db0, OrgDb, TxDb, GO.db, PFAM.db, etc.
+
 #### Propagated but not rebuilt:  
 * all ChipDb, probe and cdf packages
 * KEGG.db  
