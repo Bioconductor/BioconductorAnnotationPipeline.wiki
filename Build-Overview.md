@@ -56,7 +56,7 @@ chipsrc_*.sqlite for mouse should have 32 tables:
     - Install the modified AnnotationForge. This must be done before building the OrgDb, PFAM and GO db packages because the new versions are in the template in AnnotationForge that was just modified.
     - Run the portion of makeTerminalDBPkgs.R that generates the OrgDbs, PFAM.db and GO.db
     - Install the most current GO.db before building and checking OrgDbs
-    - Open an R session and load a newly created OrgDb object to ensure that all resources are up-to-date.
+    - Open an R session and load a newly created OrgDb object to ensure that all resources are up-to-date. Specifically, check the GO and ENSEMBL download dates in the metadata of the object. These should be more recent than the last release.
 * reactome.db
     - This package is contributed by Willem Ligtenberg. We download files from www.reactome.org and add a few tables to Willem's db. Full details in the reactome/README. 
 NOTE: As of Bioconductor 3.5, Willem has been building the full package. He was sent Marc's scripts and he now runs these in addtion to his own. There is no longer any need for us to do anything to the reactome.db package.
