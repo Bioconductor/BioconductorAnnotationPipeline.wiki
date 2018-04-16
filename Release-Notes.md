@@ -1,3 +1,27 @@
+## Bioconductor 3.7:
+
+- TODO Note refGene table issue with UCSC TxDbs
+
+- Deprecate after the release:
+  - org.At.tair.db
+  - 8 inparanoid packages 
+   (superceeded by biomaRt which can be used for updated homology mapping)
+    - hom.At.inp.db
+    - hom.Ce.inp.db
+    - hom.Dm.inp.db
+    - hom.Dr.inp.db
+    - hom.Hs.inp.db
+    - hom.Mm.inp.db
+    - hom.Rn.inp.db
+    - hom.Sc.inp.db
+
+- Next dev cycle replace KEGG.db with keggrest:
+
+The keggrest package allows people to query the updated version of KEGG and the KEGG.db package is stale. Pacckages link GOstats use KEGG.db for doing hypergeometric testing, so we need to identify packages that use KEGG.db to user keggrest if possible.
+
+
+
+
 ## Bioconductor 3.5:
 - plasmodb data need to be updated: We are using release 28 (March 2016) and the most current is version 31 (March 2017). We use version 28 because that is the last time the PlasmoDB-28_Pfalciparum3D7Gene.txt file was provided and that's what the code is set up to parse. I don't see a clear replacement - the information might be available in another file in the directory but it will take some investigation.  
 - investigate replacing KEGG with KEGGREST:  
