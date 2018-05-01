@@ -17,7 +17,7 @@
 
 - Next dev cycle replace KEGG.db with keggrest:
 
-The keggrest package allows people to query the updated version of KEGG and the KEGG.db package is stale. Pacckages link GOstats use KEGG.db for doing hypergeometric testing, so we need to identify packages that use KEGG.db to user keggrest if possible.
+The keggrest package allows people to query the updated version of KEGG and the KEGG.db package is stale. Packages like GOstats use KEGG.db for doing hypergeometric testing, so we need to identify packages that use KEGG.db to user keggrest if possible.
 
 
 
