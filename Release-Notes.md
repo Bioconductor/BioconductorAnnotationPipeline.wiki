@@ -1,8 +1,9 @@
 ## Bioconductor 3.8:
 
 - TODO Replace KEGG.db with KEGGREST (mentioned in last release)
-- TODO New builds are availiable for certain organisms (PanTro6 and DanRer11) don't work into TxDb from makeTerminalTxDb.R scripts due to lacking a clear refGene table. Figure out how to make TxDbs from this information.
-- NOTE KEGG database downloads are now behind a pay wall and inaccessable. KEGG databases must be restored from AMI to retrieve them (or all steps of creating KEGG databases can be switched off as the resource is deprecated)
+- TODO New builds are availiable for certain organisms (PanTro6 and DanRer11) aren't successfully made by plugging them into makeTerminalTxDb.R scripts due to lacking a clear refGene table. Figure out how to make TxDbs from these resources.
+
+- NOTE KEGG database downloads are now behind a pay wall and inaccessible. KEGG databases must be restored from AMI to retrieve them (or all steps of creating KEGG databases can be switched off as the resource is deprecated)
 
 - Updated download links for yeast databases
 - Correct inparanoid database downloads
