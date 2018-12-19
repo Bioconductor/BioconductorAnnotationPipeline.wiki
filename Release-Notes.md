@@ -1,3 +1,11 @@
+## Bioconductor 3.8:
+
+- TODO replace KEGG.db with KEGGREST (mentioned in last release)
+- NOTE KEGG database downloads are now behind a pay wall and inaccessable. KEGG databases must be restored from AMI to retrieve them (or all steps of creating KEGG databases can be switched off as the resource is deprecated)
+
+- Updated download links for yeast databases
+- Correct inparanoid database downloads
+
 ## Bioconductor 3.7:
 
 - TODO Note refGene table issue with UCSC TxDbs
