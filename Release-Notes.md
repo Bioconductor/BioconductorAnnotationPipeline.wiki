@@ -7,6 +7,11 @@
 
 - Updated download links for yeast databases
 - Correct inparanoid database downloads
+- Updated annosrc/ucsc/env.sh
+  - danRer11
+  - galGal6
+  - anoGam3
+  - panTro6
 
 ## Bioconductor 3.7:
 
