@@ -1,3 +1,11 @@
+## Bioconductor 3.9
+- TODO Replace KEGG.db with KEGGREST (mentioned in last release)
+- TODO `gene` resources sometimes give a future date for a resource.
+- TODO Further modify `gene/scripts/parseAlias.R` to speed up pipeline.
+
+- Modified gene/scripts/parseAlias.R to work with less memory
+- Added removed Uniprot.ws functionality to `uniprot/scripts`
+
 ## Bioconductor 3.8:
 
 - TODO Replace KEGG.db with KEGGREST (mentioned in last release)
