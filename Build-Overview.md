@@ -4,6 +4,8 @@ Code in this package builds the db0, OrgDb, PFAM, GO, KEGG, ChipDb, probe, cdf a
 
 The build system is based on a set of bash and R scripts, in various different directories that are called by the top-level master.sh script which calls sub-scripts.  
 High-level steps:  
+* clear up room on hard drive
+    - Downloading the resources and generating the annotations will take up over 100GB of disk space. Be sure to have this space otherwise the process will fail. It may be useful to decide a minimum amount of required space for the scripts to run in the future.
 * data download, parse, build
     - Run the [download](https://github.com/Bioconductor/BioconductorAnnotationPipeline/wiki/Data-Downloads) scripts.  
     - Remove old dbs from the db/ directory; save only metadata.sqlite (also under version control in case you delete it). Do not remove any files from db/ once you start parsing. Products sent there are either needed in a subsequent step or may be the final product. 
