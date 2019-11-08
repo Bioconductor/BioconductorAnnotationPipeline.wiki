@@ -1,3 +1,5 @@
+## NOTE: Documentation has moved to the [README file](https://github.com/Bioconductor/BioconductorAnnotationPipeline/blob/master/README.md) for this repo
+
 This page describes the data downloaded to make the annotations. The sections below are named the same as the code directory that holds the scripts and are called from src_download.sh.
 
 #### Scripts  
