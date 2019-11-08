@@ -1,3 +1,5 @@
+## NOTE: Documentation has moved to the [README file](https://github.com/Bioconductor/BioconductorAnnotationPipeline/blob/master/README.md) for this repo
+
 ## Bioconductor 3.9
 - TODO Replace KEGG.db with KEGGREST (mentioned in last release)
 - TODO `gene` resources sometimes give a future date for a resource.
